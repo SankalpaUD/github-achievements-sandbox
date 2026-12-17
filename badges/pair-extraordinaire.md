@@ -1,3 +1,3 @@
 # Pair Extraordinaire
 
-Unlocked by merging a Pull Request containing a co-authored commit with `ML-fdo`.
+Unlocked by merging a Pull Request containing a valid `Co-authored-by` commit trailer with `ML-fdo`.
